@@ -40,11 +40,10 @@ Rule `60122` (Logon failure, level 5) is the built-in Windows rule. My rule fire
 - On the fifth failure within 60 seconds, rule **100100** fired at **level 12**.
 - The alerts were mapped to MITRE techniques (Brute Force, Valid Accounts, and others).
 
-![Agent active](screenshots/01-agent-active.png)
-![Overview](screenshots/02-overview-level12.png)
-![Alert timeline](screenshots/03-alert-timeline.png)
-![MITRE ATT&CK](screenshots/05-mitre.png)
-
+![Agent active](01-agent-active.png)
+![Agent overview](02-agent-overview.png)
+![Alert timeline](03-alert-timeline.webp)
+![MITRE ATT&CK](05-mitre.webp)
 ## What I learned
 
 - How a SIEM pipeline works: agent, collection, rule matching, alert, dashboard.
